@@ -1649,5 +1649,15 @@
     "otro_idioma": false,
     "hora": "22:10",
     "run": 46209198298
+  },
+  {
+    "fecha": "2026-11-28",
+    "turno": 10,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El dato sobre la negativa de Rockstar a incluir un parque estilo Disney no se encuentra en el material provisto."
+    ]
   }
 ]
