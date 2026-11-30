@@ -1841,5 +1841,21 @@
     "otro_idioma": false,
     "hora": "23:49",
     "run": 46342232819
+  },
+  {
+    "fecha": "2026-11-30",
+    "turno": 1,
+    "tipo": "clip",
+    "titulo": "Rubius intenta despegar un hidroavión en la playa de GTA 6",
+    "clip": "https://www.twitch.tv/rubius/clip/RespectfulEncouragingDragonflyPunchTrees-XCRsR9nN9FGQLrBF",
+    "streamer": "Rubius",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "10:20",
+    "run": 46425990927
   }
 ]
