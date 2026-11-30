@@ -1926,5 +1926,21 @@
     "otro_idioma": false,
     "hora": "17:13",
     "run": 46502134996
+  },
+  {
+    "fecha": "2026-11-30",
+    "turno": 6,
+    "tipo": "clip",
+    "titulo": "Rubius intenta despegar un avión en la playa de GTA 6",
+    "clip": "https://www.twitch.tv/rubius/clip/CrepuscularGrossPepperoniShadyLulu-wp4Y_zqf9nJSh-Lm",
+    "streamer": "Rubius",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "17:58",
+    "run": 46510334920
   }
 ]
