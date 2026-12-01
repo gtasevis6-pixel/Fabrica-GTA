@@ -2088,5 +2088,24 @@
     "otro_idioma": false,
     "hora": "18:13",
     "run": 46744416970
+  },
+  {
+    "fecha": "2026-12-01",
+    "turno": 5,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo conseguir el Banshee clásico y un trofeo oculto",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://rockstarintel.com/gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg/"
+    ],
+    "resultados": {
+      "youtube": "f0IDBUWFQSM",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "20:07",
+    "run": 46762411616
   }
 ]
