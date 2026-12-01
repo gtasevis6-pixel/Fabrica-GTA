@@ -2027,5 +2027,16 @@
     "otro_idioma": false,
     "hora": "09:55",
     "run": 46649575403
+  },
+  {
+    "fecha": "2026-12-01",
+    "turno": 2,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: No hubo noticias ni guías nuevas que valgan la pena.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El dato sobre los 44 millones de jugadores filtrados por Sony no aparece en absoluto en el material provisto."
+    ]
   }
 ]
