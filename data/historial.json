@@ -2038,5 +2038,22 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El dato sobre los 44 millones de jugadores filtrados por Sony no aparece en absoluto en el material provisto."
     ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "turno": 2,
+    "tipo": "clip",
+    "titulo": "Duchita con Lucía",
+    "clip": "https://www.twitch.tv/thegrefg/clip/SpookyNiceWaffleLeeroyJenkins-C0g4wM95tQeeS_5z",
+    "streamer": "TheGrefg",
+    "links": [],
+    "resultados": {
+      "youtube": "edDuNwobxwk",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "14:20",
+    "run": 46697432564
   }
 ]
