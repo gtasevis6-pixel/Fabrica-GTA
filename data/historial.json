@@ -1959,5 +1959,24 @@
     "otro_idioma": false,
     "hora": "19:02",
     "run": 46521673930
+  },
+  {
+    "fecha": "2026-11-30",
+    "turno": 8,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo encontrar el easter egg de Scarface y un arma",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://rockstarintel.com/how-to-find-the-gta-vi-scarface-easter-egg-unlock-a-special-weapon/"
+    ],
+    "resultados": {
+      "youtube": "-umpf5Tt-DY",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "21:38",
+    "run": 46544972261
   }
 ]
