@@ -2324,5 +2324,16 @@
     "otro_idioma": false,
     "hora": "16:05",
     "run": 47179385830
+  },
+  {
+    "fecha": "2026-12-03",
+    "turno": 5,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: La información sobre la misión 'Intimando con Boobie' y los detalles del capítulo tres no figuran en el material proporcionado.; El audio y el texto usan el voseo ('tenés', 'buscá', 'debés'), lo cual está prohibido por las reglas de estilo latino neutro.; El caption incluye una pregunta de interacción ('¿Qué te está pareciendo el capítulo tres?') que no está permitida según la regla de no usar frases de despedida o interacción típicas.; Los subtítulos presentan errores tipográficos visibles en los fotogramas (ej: 'AVATRAMAN LA').",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El guion afirma que Rockstar acaba de confirmar el lanzamiento en Steam, pero el material indica que fue Take-Two en un documento legal (no es un anuncio directo de Rockstar).; El guion dice que el juego 'ya es un éxito en consolas', pero según el material el juego aún no ha salido (se menciona un estreno físico en 2026 en los artículos de referencia).; El video utiliza clips de streamers jugando a lo que parece ser GTA 5 con mods o una versión no oficial, lo cual puede confundir al usuario o sugerir acceso a contenido filtrado/falso.; Se afirma que el juego 'rompió récords de actividad en Steam' sin que esto figure en el material proporcionado."
+    ]
   }
 ]
