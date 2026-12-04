@@ -2369,5 +2369,21 @@
     "otro_idioma": false,
     "hora": "02:05",
     "run": 47269365488
+  },
+  {
+    "fecha": "2026-12-03",
+    "turno": 10,
+    "tipo": "clip",
+    "titulo": "Momento extremo volando en GTA 6",
+    "clip": "https://www.twitch.tv/djmariio/clip/PlumpCrispyToothDBstyle-SQSMWLE6KS5wIs5z",
+    "streamer": "DjMaRiiO",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "03:10",
+    "run": 47277856804
   }
 ]
