@@ -2428,5 +2428,22 @@
     "otro_idioma": false,
     "hora": "12:15",
     "run": 47360646571
+  },
+  {
+    "fecha": "2026-12-04",
+    "turno": 3,
+    "tipo": "clip",
+    "titulo": "Se peleó con un NPC para recuperar su camioneta y pasó esto",
+    "clip": "https://www.twitch.tv/iaaras2/clip/RealExuberantNuggetsBIRB-AP1RJunKI64FyYhf",
+    "streamer": "iaaraS2",
+    "links": [],
+    "resultados": {
+      "youtube": "d4CQN2HCELA",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "13:13",
+    "run": 47371459962
   }
 ]
