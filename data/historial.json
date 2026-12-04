@@ -2335,5 +2335,22 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El guion afirma que Rockstar acaba de confirmar el lanzamiento en Steam, pero el material indica que fue Take-Two en un documento legal (no es un anuncio directo de Rockstar).; El guion dice que el juego 'ya es un éxito en consolas', pero según el material el juego aún no ha salido (se menciona un estreno físico en 2026 en los artículos de referencia).; El video utiliza clips de streamers jugando a lo que parece ser GTA 5 con mods o una versión no oficial, lo cual puede confundir al usuario o sugerir acceso a contenido filtrado/falso.; Se afirma que el juego 'rompió récords de actividad en Steam' sin que esto figure en el material proporcionado."
     ]
+  },
+  {
+    "fecha": "2026-12-03",
+    "turno": 8,
+    "tipo": "clip",
+    "titulo": "¡Casi lo logra! El fail más épico en avioneta de GTA 6",
+    "clip": "https://www.twitch.tv/djmariio/clip/SeductiveBelovedCiderStrawBeary-Gpe5MZ61ma819fMe",
+    "streamer": "DjMaRiiO",
+    "links": [],
+    "resultados": {
+      "youtube": "C9vJM-_XZP0",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "00:30",
+    "run": 47258165067
   }
 ]
