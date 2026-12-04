@@ -2385,5 +2385,15 @@
     "otro_idioma": false,
     "hora": "03:10",
     "run": 47277856804
+  },
+  {
+    "fecha": "2026-12-04",
+    "turno": 1,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: Información no presente en el material: el dato de que Rockstar confirmó más de 33,000 NPCs únicos no aparece en ninguna de las fuentes proporcionadas.; Presentar datos no confirmados/rumores como información oficial confirmada por Rockstar."
+    ]
   }
 ]
