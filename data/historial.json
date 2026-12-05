@@ -2614,5 +2614,21 @@
     "otro_idioma": false,
     "hora": "12:55",
     "run": 47537894778
+  },
+  {
+    "fecha": "2026-12-05",
+    "turno": 4,
+    "tipo": "clip",
+    "titulo": "La reacción de este NPC en GTA 6 es increíble",
+    "clip": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+    "streamer": "CohhCarnage",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": true,
+    "hora": "16:06",
+    "run": 47555957245
   }
 ]
