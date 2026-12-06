@@ -2746,5 +2746,24 @@
     "otro_idioma": false,
     "hora": "10:10",
     "run": 47651927953
+  },
+  {
+    "fecha": "2026-12-06",
+    "turno": 2,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «El paraíso perdido» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObW1vZGJ2elU0N2RsWHpqRzhTaE9lMXpsVHNSYktEZzh2S05WVVVNcEpHbUE4LTdwY0JuRUhpcFU4UTA0dTVKUFBQQVhkVmZsdC1Fb05jdWNmX1FvZk1NTjBKUUZEb1hJSVNZYUEtV2hwd3dobGQ1ZXJiU2FDOW8yZF90ZWxTcGlZT1RheXRQTVlERHJRTzllYjBqUGY2UUVFVVJScjBSd0F2MnIwM0s1c1ZYRjE3UUVxSzlyU1BDUmFuSVpJemdYSklqeTZ6RU1uUER3d3BhQdIB6wFBVV95cUxPVjRRcTQ1N3pIOFZHX0lueFNjOFRaNHB2SmwxWlNKdkRFaDV6QUI0Z0MwV1hvZnZWM2UzMVUxOXZjVkhNQnNzRVcySWF0OE1rTVJfY0pFSElmSzVZaU5lOV9OV3VwWHhIaWJJVTkxTGh2SGtvLU9HTFF3aTdIMXIwQ2lvUzV0ZlNQQ3g5QzBNbGh4UW56TS1wR1E4SnpGeWl1WWN5em4ycGJSNjFRQmNLQ21IUlFYZjhsMl83MV9RelJ0djJfdVdxX240ZXktVVVhRENsMF9iY2hTcUVqTTVBQ2RJRjVGYktxTUsw?oc=5"
+    ],
+    "resultados": {
+      "youtube": "YwjElzCf9PA",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "11:10",
+    "run": 47658157989
   }
 ]
