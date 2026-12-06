@@ -2811,5 +2811,16 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: Información inventada: el material proporcionado no contiene ninguna información sobre cambios en el sistema de vuelo, físicas de viento o turbulencias. Solo menciona misiones, fechas de lanzamiento y noticias externas.; Clickbait: el video habla sobre volar pero las imágenes muestran a un personaje caminando y manejando un auto.; El texto da a entender que hubo una confirmación oficial de Rockstar que no existe en el material."
     ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "turno": 5,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: El material proporcionado no contiene información sobre la mecánica de pesca en GTA 6 (las fuentes son listados de misiones y guías generales sin detalles de gameplay de pesca).; El video muestra imágenes de Red Dead Redemption 2 (se ve un ovni y un personaje con ropa de esa época) y contenido de otros juegos, no de GTA 6.; Se están inventando mecánicas detalladas (burbujas, tipos de cebo, cansado del pez) que no están en el material adjunto.; El audio menciona 'Vice City' y 'vender en los muelles' basándose en supuestos, no en el material oficial.; El contenido infringe la regla de no inventar funciones del juego.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El material proporcionado no contiene ninguna declaración de Rockstar Games sobre qué fue lo más difícil de crear ni menciones a misiones silenciosas.; El contenido inventa datos y declaraciones de los desarrolladores que no figuran en el material de referencia.; Se utiliza el término 'revela' y 'confirmó' para información inexistente, lo cual es clickbait falso."
+    ]
   }
 ]
