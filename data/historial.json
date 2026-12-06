@@ -2800,5 +2800,16 @@
     "otro_idioma": false,
     "hora": "14:56",
     "run": 47680895832
+  },
+  {
+    "fecha": "2026-12-06",
+    "turno": 5,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: El gancho tiene tilde (Activá) y la regla prohíbe el voseo.; El título tiene voseo (tenés).; El video afirma que hay '61 códigos de trucos' y datos específicos sobre cómo activarlos, pero el material proporcionado solo muestra titulares de guías generales sin confirmar la cantidad exacta ni el método de activación.; El texto del video e imágenes presentan datos como hechos (61 trucos, botones o celular) que no están en el material de referencia.; No se permite inventar números ni funciones si no están en el material.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: Información inventada: el material proporcionado no contiene ninguna información sobre cambios en el sistema de vuelo, físicas de viento o turbulencias. Solo menciona misiones, fechas de lanzamiento y noticias externas.; Clickbait: el video habla sobre volar pero las imágenes muestran a un personaje caminando y manejando un auto.; El texto da a entender que hubo una confirmación oficial de Rockstar que no existe en el material."
+    ]
   }
 ]
