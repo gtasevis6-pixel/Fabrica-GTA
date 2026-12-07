@@ -3029,5 +3029,15 @@
     "otro_idioma": false,
     "hora": "17:51",
     "run": 47914503338
+  },
+  {
+    "fecha": "2026-12-07",
+    "turno": 7,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El video utiliza voseo ('¿Ya tenés tu copia?') lo cual está prohibido por las reglas de estilo (solo español latino neutro).; Los subtítulos están mal sincronizados o incompletos ('No me lo' / 'creer').; El texto del video contiene un error de capitalización ('eLiminado')."
+    ]
   }
 ]
