@@ -3156,5 +3156,23 @@
     "otro_idioma": false,
     "hora": "13:48",
     "run": 48100486556
+  },
+  {
+    "fecha": "2026-12-08",
+    "turno": 4,
+    "tipo": "novedad",
+    "titulo": "GTA 6: nueva actualización y todos los cambios del parche",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0ZZTmMtdWdYd1dNTUZPVy1teUJMZnZYdkp4dlJIM2FKMnhvTUNYRDd5elk1Q0E5anB6eGV6bHFDSWZPWGktR1EtVURicE43RThZV3VxZmg4a1FxWWttMTc1c0xobXdJTy1hOVBIUkxqU3F0WnMzOE5ISXR0Z0dFUGNIQ0xFWHhORXhHbW5GMEdHMnk2RUdPRUhGYmZTcHVabTd0MkRWZnBCNDB2QzBXdTlQNlVhN3lyUnY2LVpfUVo4X3g3cjlUUlYtcXV6RnE0NGh4M0U4aHZkcXAwYkNaeTJIWHNFNkQtcjZEdDkteG45T3dKcURLMEtMSFhxSlBmbVHSAYcCQVVfeXFMTjZWV0hDME1tM3Z2ZTJvcEE4NlA4SVNZTnQzWXpHbWp4WHFpZzNqTlc0SFh2NEdfb29pVDdlb2FCTDVpSjkyak1oakVPbEdlbDQ3cDV5MkNBdDJKaHZ6eFBpRlRMczZXa0I1aWR5OGFRenNNM05lN0Z6NkRvSTNyLUNEaHBUbEtHYnFCa0lzX0VkNlFDVXFxYXBLS2xyM3VlNm5aVlcycFdoblM0Z0h4Wm9KTzFBaHl4NXpDUVZxVkdOLWhQVEZmTy0xY2dFalAwUHluSGZYVVB6bTBXdnNpaGswZFlkb2p2aXd3M25oYkE0cm1PQ1NaQjRxRkU5ZVBFRjdRblktbjQ?oc=5"
+    ],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "16:45",
+    "run": 48144155929
   }
 ]
