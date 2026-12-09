@@ -3243,5 +3243,22 @@
     "otro_idioma": false,
     "hora": "20:39",
     "run": 48187269008
+  },
+  {
+    "fecha": "2026-12-08",
+    "turno": 9,
+    "tipo": "clip",
+    "titulo": "El peor vuelo de IlloJuan en GTA",
+    "clip": "https://www.twitch.tv/illojuan/clip/ClumsyCrepuscularFrogNotLikeThis-Nv_cDcSTXDIo85el",
+    "streamer": "IlloJuan",
+    "links": [],
+    "resultados": {
+      "youtube": "9M2ylbDf4d8",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "23:02",
+    "run": 48208759541
   }
 ]
