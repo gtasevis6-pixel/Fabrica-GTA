@@ -3260,5 +3260,21 @@
     "otro_idioma": false,
     "hora": "23:02",
     "run": 48208759541
+  },
+  {
+    "fecha": "2026-12-08",
+    "turno": 10,
+    "tipo": "clip",
+    "titulo": "Illojuan se enoja con su chat en directo",
+    "clip": "https://www.twitch.tv/illojuan/clip/DiligentAntediluvianTardigradeWow-HDEyszHpdAqCIsxi",
+    "streamer": "IlloJuan",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "00:15",
+    "run": 48218415231
   }
 ]
