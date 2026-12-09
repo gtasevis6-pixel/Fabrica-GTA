@@ -3309,5 +3309,24 @@
     "otro_idioma": false,
     "hora": "11:40",
     "run": 48323625309
+  },
+  {
+    "fecha": "2026-12-09",
+    "turno": 3,
+    "tipo": "novedad",
+    "titulo": "GTA 6 llega a televisores Samsung sin necesidad de consola",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWHd6MkVCa1lKV2JpSXNnaXRFRnM3ajhuQ1lzendJaFEzRmY3NmdHWHhXb1lEQll3OGlCUHZsSVF2ZVUtdmV0SlByN0tCeV9XQWVvYkdYcnhzS2MxbVAzbEhTVGVyX3VMS1YtbnZ2SVVHd3hXNFQwSm0yZzFVMmc2cVhNTnFDUmRRQS1QZnliYmFGMlgxQnlERVhvYl80NGp2T1R3QkJFaHNPclN2ZFMxZV9EQ05RaHpwN1JvVkZkQ0hFaHp4R2VwZVBpY2tndzItb2h5VUllMGZuTDVaZ3lVQlVFNA?oc=5"
+    ],
+    "resultados": {
+      "youtube": "oGgf_usjJQs",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "15:17",
+    "run": 48368055167
   }
 ]
