@@ -3449,5 +3449,22 @@
     "otro_idioma": false,
     "hora": "10:16",
     "run": 48552804138
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 2,
+    "tipo": "clip",
+    "titulo": "VEGETTA777 nos enseña cómo escapar de la policía",
+    "clip": "https://www.twitch.tv/vegetta777/clip/DepressedSmilingMosquitoPraiseIt-oWpUznsOGhecSBnI",
+    "streamer": "VEGETTA777",
+    "links": [],
+    "resultados": {
+      "youtube": "ZtiKcRsU_8M",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "12:33",
+    "run": 48579155802
   }
 ]
