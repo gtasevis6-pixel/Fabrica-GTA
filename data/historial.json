@@ -3561,5 +3561,24 @@
     "otro_idioma": false,
     "hora": "09:07",
     "run": 48777951326
+  },
+  {
+    "fecha": "2026-12-11",
+    "turno": 2,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo encontrar a los turistas desaparecidos en Port Gellhorn",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmd3NUNLbmo5YUxIUnBQVnQ5akhESEdSYno1RnBEWjFxZ3BQamh5X1I3ejFTam5OeTJkek0zSXhCOWs0YnYxLXZ6TTFXR3lvNDNRWW04dWxSNXl5cUc0WmVVRi1zYVFKNk0yT1dQd0JFY1pYZzB0eXBYaUY4UEltbWRNV3BiTmRoTGdEUFZKaHJZTGVOdUt3ZlRVSFVjNVNDWURWcTFCVmtuOGxhRGMxcHk3dWd3ajhvU2NiUFNIQVJWYkZ5cWfSAcsBQVVfeXFMT1R2MTJ4TndHZ1VSQ2U3VHJFRTlwRkIxTzREUlB6M0Fqd0QwQWV1SHkxb0xWNFdIZnJpYUFnaW9sS1VaMzAza3NZdFFuSWN4WkhjSVpnSTJLX2JUaEhRNEpQUTRra3Vja2JWLURZb1NYcGUzaGZhRGZDTms2SGdRdVJaaVRlQ2tZMThwcE9DNnJZSVVPcHFyQWlNb0laVmdsWVh4SVRWbmxmVHRMdGlRWUtzWlkzUmVXOWpwY1d3bXVQYVBOOUtWUmFJUmc?oc=5"
+    ],
+    "resultados": {
+      "youtube": "JZT_or_qk6I",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "12:19",
+    "run": 48810528855
   }
 ]
