@@ -3501,5 +3501,16 @@
     "otro_idioma": false,
     "hora": "21:16",
     "run": 48678788436
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 8,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: Hay un spoiler gigante en la portada y en los fotogramas: la pantalla dice HISTORIA COMPLETADA y muestra detalles de completar el juego al 100%. Las reglas prohíben spoilers de la historia.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: Los datos de '60 millones de copias en 21 días', 'Alinea Analytics' y la comparación con Skyrim no existen en el MATERIAL provisto.; El caption y la voz en off usan voseo ('tenés', '¿Vos ya compraste?'), rompiendo la regla de español latino neutro sin voseo.; La portada muestra una pantalla de 'Historia completada' que no tiene relación con el tema de la novedad y sugiere el final del juego."
+    ]
   }
 ]
