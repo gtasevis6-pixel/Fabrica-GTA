@@ -3723,5 +3723,21 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: La información sobre la banda sonora de Justice lanzada de forma oficial no está presente en el material provisto.; El material habla sobre The Game Awards 2026, premios ganados, comparaciones con Zelda y alertas de malware, por lo que toda la noticia fue inventada."
     ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 1,
+    "tipo": "clip",
+    "titulo": "Buscaba el accidente en Vice City y terminó así",
+    "clip": "https://www.twitch.tv/staryuuki/clip/HardEphemeralShingleNinjaGrumpy-TojZJMLrd0Q7lyml",
+    "streamer": "Staryuuki",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "10:23",
+    "run": 48978349833
   }
 ]
