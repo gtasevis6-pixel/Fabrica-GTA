@@ -3808,5 +3808,15 @@
     "otro_idioma": false,
     "hora": "16:18",
     "run": 49013827289
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 6,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: En las novedades, cada dato debe estar respaldado por el MATERIAL provisto. La información sobre la mecánica del tráfico para reducir la carga de la consola en GTA 6 no aparece en ninguna de las fuentes proporcionadas."
+    ]
   }
 ]
