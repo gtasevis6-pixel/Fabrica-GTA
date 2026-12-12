@@ -3667,5 +3667,22 @@
     "otro_idioma": false,
     "hora": "20:45",
     "run": 48899190615
+  },
+  {
+    "fecha": "2026-12-11",
+    "turno": 8,
+    "tipo": "clip",
+    "titulo": "Logró robar el caza militar y escapar",
+    "clip": "https://www.twitch.tv/densitta/clip/PrettyHotRadicchioWutFace-AAQR84WWI0U5_YZn",
+    "streamer": "densitta",
+    "links": [],
+    "resultados": {
+      "youtube": "xJreC-yMBso",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "21:40",
+    "run": 48906385713
   }
 ]
