@@ -3818,5 +3818,21 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: En las novedades, cada dato debe estar respaldado por el MATERIAL provisto. La información sobre la mecánica del tráfico para reducir la carga de la consola en GTA 6 no aparece en ninguna de las fuentes proporcionadas."
     ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 6,
+    "tipo": "clip",
+    "titulo": "El peor escape en moto de Vice City",
+    "clip": "https://www.twitch.tv/danielaazuaje_/clip/AliveBlazingStorkResidentSleeper-U6qtlifkQuxDWpkm",
+    "streamer": "DanielaAzuaje_",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "18:51",
+    "run": 49029778023
   }
 ]
