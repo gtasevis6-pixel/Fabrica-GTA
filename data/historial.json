@@ -3703,5 +3703,15 @@
     "otro_idioma": false,
     "hora": "23:27",
     "run": 48918182707
+  },
+  {
+    "fecha": "2026-12-11",
+    "turno": 10,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: Información inventada: el material provisto solo habla de los premios ganados por GTA 6 en The Game Awards, malware y un logro/trofeo, en ningún momento menciona confirmación oficial de Rockstar sobre lanzamiento en Steam o PC.; Clickbait que el material no sustenta y violación de la regla de no inventar funciones ni datos no presentes en el material."
+    ]
   }
 ]
