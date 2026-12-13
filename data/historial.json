@@ -3885,5 +3885,15 @@
     "otro_idioma": false,
     "hora": "22:49",
     "run": 49052050345
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 10,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: La información sobre el mensaje oculto en la radio CircoLoco Records Radio y la canción Rhythm of the Night de Michael Bibi no existe en el material proporcionado; fue completamente inventada."
+    ]
   }
 ]
