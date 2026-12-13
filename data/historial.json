@@ -3963,5 +3963,23 @@
     "otro_idioma": false,
     "hora": "13:11",
     "run": 49131472564
+  },
+  {
+    "fecha": "2026-12-13",
+    "turno": 4,
+    "tipo": "novedad",
+    "titulo": "GTA 6: el detalle del mundo abierto que confirmó Rockstar",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV05WeXprZmVVbHFTMXRQTTUwMk1LRERXYTJhdUNIak5IbHA4S1BJTVZkR1phZTU0NXhNbDBKdFZEU3FETndaMmFLRlZ6VXFkR3VCZnFLdzRrZktScVhPcU8zVWpoZHh4YzVEOU1CN1haOWNJWkFrZ2dENEZMYUFZZXlmT25fMWRrcmt0bk9oYmtaa1FYWVQzYTNwNG42ek1sbVRYN1lfTUM0MjdCMWtYVUNXeHpkQ25FOUwtdm1tSE45YllfaTVfQ1ZZZzdoQjhnQVJVRDlFOUJXcmZObW9DWmh2N00xdW_SAewBQVVfeXFMUE5WMHNRUUk5SmhFejBVY3BqRHZxOHExOXgwbVhLMzR6TUhCWDZWZnhyV1pOaklSelU0S1NkR05IOXFBaVNrZno4bHVMN0FMdUpUcUg3bjhvVlZCV2RPeHVwREtNY0syU1FESS1zaEVYSXlQT3BFdUxKN0RwUmN4amZFaTg2ejdmUmxZQWZuRmszUDBVdTRfNmxxLVFxb05ZaUIzYU1BQUVVQ2Jkd05Kc2F6S3JiNWRyVTQyMjJDOEphNGhZNDgtVFJVZXhZalBNN19FUlZpVDRXY3U1VHBMVW5OSHZZb3RPckVvM0g?oc=5"
+    ],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "15:14",
+    "run": 49144627649
   }
 ]
