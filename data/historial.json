@@ -3927,5 +3927,24 @@
     "otro_idioma": false,
     "hora": "09:43",
     "run": 49110236087
+  },
+  {
+    "fecha": "2026-12-13",
+    "turno": 2,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «Palabra de Seguridad» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmVodDl6SldtT3c1UVRINmlCMG1Lc2ZkUjVCWE1iZHJNVmNmNXpjNEVqZ2pFWkRJU1FhNm9kYTI0cnlDQlJRRVYtZ1ozT1ZXbEdDVUU3b3ZVN0gtRUV4S0FYMkx5UWY0cHdESnpQMUxNNWVDVjVrcmlqTFpWT0lHcWtoTDluWlhFRkV3Q3kwVGp4VVlkTkxsc1FlQnB3d05Db0VLTUZIbldGSWhIZGFieFkzMA?oc=5"
+    ],
+    "resultados": {
+      "youtube": "EM46e5b_4xI",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "11:07",
+    "run": 49118508519
   }
 ]
