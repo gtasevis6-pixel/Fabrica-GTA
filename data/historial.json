@@ -4014,5 +4014,15 @@
     "otro_idioma": false,
     "hora": "19:46",
     "run": 49173651508
+  },
+  {
+    "fecha": "2026-12-13",
+    "turno": 7,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El contenido sobre Manni L. Perez ganando Mejor Actuación en The Game Awards 2026 no existe en el material proporcionado; está totalmente inventado."
+    ]
   }
 ]
