@@ -4119,5 +4119,23 @@
     "otro_idioma": false,
     "hora": "13:10",
     "run": 49327557898
+  },
+  {
+    "fecha": "2026-12-14",
+    "turno": 4,
+    "tipo": "novedad",
+    "titulo": "GTA 6: Microsoft banea por error a jugadores por un logro",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeXlIcy1TRkZ4OUoycGlXQ2NHVzl6RHFvTU4yYkVNamFXNERna2VBaEJEd0FoTzlwNnJDVk9pRmhVRVRQYTA4VDJCQTdncl9DcnRLMnk5UnVkcm05Zmo4RHlYYXJ1dlZSOW1MQm53VXVndm5qRWhVTElUbXFMYkJKdlAyRFVLQ3k1S1o0dkVFUlJqNVVDMUEwVlFIX1YwSEc0cWRwWkNKWWVXM1JJemZzQm9EME5STGRISjc2Y2EwVU8xdHhZYkpUMGpIb3J3blhrSkpCa2dsSkNVN0pNQy14c1htajlqMHRD0gHuAUFVX3lxTE5MMGM3OHhraDVPWGhTbUZWSzVOY2ZpdnUwcVZtTnhkM1dYY2VuMWZVR1FfQ3RwS0VBZktucl9DTVNzQW5PRXZnYW5QSjVCRmZ6cS1lVWpYSmRUdW9YQzlrMnAzaG9XWUxLUTViejZrem90UHV2M2QxT0dRbHB4MFJuSGFaZFk4VFVWM0tYZlJMLVI2azd5YmVYbHlDanN0TXN5RDA4TnlLdHl5dmNwMEw3UHZsSzYzSXRpR3A0LXItUkhoVmplWlRJUUhVTlluMms2NlNibk12ZmdnbWpQQ2tSZUU2Nzg2VHRPNHByUGc?oc=5"
+    ],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "15:03",
+    "run": 49349601385
   }
 ]
