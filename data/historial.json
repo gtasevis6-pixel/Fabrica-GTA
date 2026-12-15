@@ -4286,5 +4286,23 @@
     "otro_idioma": false,
     "hora": "14:45",
     "run": 49603298102
+  },
+  {
+    "fecha": "2026-12-15",
+    "turno": 4,
+    "tipo": "novedad",
+    "titulo": "GTA 6 en PC: Rockstar confirma oficialmente su llegada",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UWTdHcGpZTkV1ZnZGNDExS1dmOHlSYV9NRnpFMWZicmRpbzRiNk5MWnZqcnZqRDJldGtBbjlkQTkwdDJpQThjWUJuWUFqZ25pbTVHVWVzQkh4N240OWFfem1XaEZLTWVVOGRqNjVRSnZPVGExMXBGNUd3?oc=5"
+    ],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "15:52",
+    "run": 49618668630
   }
 ]
