@@ -4172,5 +4172,15 @@
     "otro_idioma": false,
     "hora": "18:51",
     "run": 49399170262
+  },
+  {
+    "fecha": "2026-12-14",
+    "turno": 7,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: La información sobre la supuesta ciudad submarina/ruinas en Bahía Leonida y la pista en CircoLoco con Michael Bibi fue inventada por completo y no figura en ninguna parte del material provisto.; El gancho, título y guion prometen una ciudad submarina pero las imágenes muestran gameplay genérico en tierra conduciendo y caminando, sin relación con el contenido."
+    ]
   }
 ]
