@@ -4232,5 +4232,15 @@
     "otro_idioma": false,
     "hora": "03:26",
     "run": 49478013950
+  },
+  {
+    "fecha": "2026-12-15",
+    "turno": 1,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: La información presentada es falsa y no figura en el MATERIAL proporcionado. En ningún punto de las fuentes se menciona una alianza con el Miami Heat, el evento 'Una noche en Vice City' o una recaudación de cinco millones de dólares.; El video utiliza gameplay de streamers (Roier, iaaraS2) para ilustrar una noticia de la cual no existe evidencia en los enlaces adjuntos.; Se presentan rumores o datos inventados como hechos reales, rompiendo la regla de no inventar números ni funciones del juego."
+    ]
   }
 ]
