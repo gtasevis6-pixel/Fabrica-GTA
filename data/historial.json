@@ -4242,5 +4242,15 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: La información presentada es falsa y no figura en el MATERIAL proporcionado. En ningún punto de las fuentes se menciona una alianza con el Miami Heat, el evento 'Una noche en Vice City' o una recaudación de cinco millones de dólares.; El video utiliza gameplay de streamers (Roier, iaaraS2) para ilustrar una noticia de la cual no existe evidencia en los enlaces adjuntos.; Se presentan rumores o datos inventados como hechos reales, rompiendo la regla de no inventar números ni funciones del juego."
     ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "turno": 1,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: La información sobre la colaboración de Rockstar Games con el Miami Heat y la recaudación de cinco millones de dólares no figura en el material proporcionado.; El contenido del video presenta una noticia inventada que no coincide con los artículos de prensa adjuntos.; El video utiliza imágenes de clips de streamers (Roier, iaaraS2) para ilustrar una supuesta novedad, lo cual no es correcto para este tipo de contenido.; El material proporcionado solo habla sobre el lanzamiento en PC, impacto en juegos anteriores de Rockstar, el uso de IA y una noticia sobre una mujer que creó un juego casero."
+    ]
   }
 ]
