@@ -4450,5 +4450,22 @@
     "otro_idioma": false,
     "hora": "13:44",
     "run": 49848159460
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 3,
+    "tipo": "clip",
+    "titulo": "Por eso no hay que usar el celular manejando en GTA",
+    "clip": "https://www.twitch.tv/pacodelmazo/clip/SlipperyHungryDuckBCouch-vR-mmScFCtl9G4fj",
+    "streamer": "pacodelmazo",
+    "links": [],
+    "resultados": {
+      "youtube": "ite9yYCcIrA",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "14:25",
+    "run": 49856600614
   }
 ]
