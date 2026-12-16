@@ -4431,5 +4431,24 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El material proporcionado no contiene ninguna información sobre un evento de los Miami Heat llamado 'A Night in Vice City' ni sobre una recaudación de cinco millones de dólares. Según las reglas, no se puede inventar información que no esté presente en el material."
     ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 2,
+    "tipo": "guia",
+    "titulo": "GTA 6: como pasar «Se va notando» (guia facil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2sxcmxGQ1ctRGw2MUlGQmZVd0ozb0xRZmxFOUJFdFZhc1FZaE1CRXRuTUd4U3BGTTNORjd6QkU5UVV2Z3d5bVRlejFqZzdxRXNZVFk2aVRETHlhNnR3My11QUc1RFBtM08yMzZOU2g0UUtlamVwY1o1VjRpVldpVVpualFFTU1NYnA3djJLSncyVEJMcktZMWtHanV4QWpTYXfSAacBQVVfeXFMTlVwSzdzVkxEMHFvTUl3VlhjNTFOMUNQd0U3QzFXWkFlTlpzaURVOEN4VDhYc0NWYUNvN1FDZFRoUjA1V1dfd2ZLVE04a3VYVnRNVGhGcTNBOWRKMkpCcG5DcmYyUG9zbllLcTM5NWR1M0Q4SUtTNS00eXp4a3FzcWxEMm9ZbTNXcUgxOTF6SnN1dGI1aDhtazhCMTAtN05sa2s0OWJrQ1E?oc=5"
+    ],
+    "resultados": {
+      "youtube": "eG75dB2MBOQ",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "13:44",
+    "run": 49848159460
   }
 ]
