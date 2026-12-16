@@ -4518,5 +4518,15 @@
     "otro_idioma": false,
     "hora": "19:19",
     "run": 49917633723
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 7,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El video afirma que el auto 'Cuban Hermes' está de vuelta en GTA 6 basándose en un hallazgo de un streamer, pero este dato no figura en el material proporcionado.; El material proporcionado trata sobre misiones secundarias, lanzamientos en PC y logros, pero no menciona el regreso del vehículo Cuban Hermes ni tributos nostálgicos específicos.; El contenido presentado como 'novedad' utiliza información que no está verificada por el material adjunto, lo cual infringe la regla de no inventar datos ni presentar rumores como hechos."
+    ]
   }
 ]
