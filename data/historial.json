@@ -4420,5 +4420,16 @@
     "otro_idioma": false,
     "hora": "10:01",
     "run": 49800559636
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 2,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: No hubo noticias ni guías nuevas que valgan la pena.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El material proporcionado no contiene ninguna información sobre un evento de los Miami Heat llamado 'A Night in Vice City' ni sobre una recaudación de cinco millones de dólares. Según las reglas, no se puede inventar información que no esté presente en el material."
+    ]
   }
 ]
