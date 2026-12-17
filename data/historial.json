@@ -4659,5 +4659,21 @@
     "otro_idioma": false,
     "hora": "13:20",
     "run": 50097697809
+  },
+  {
+    "fecha": "2026-12-17",
+    "turno": 4,
+    "tipo": "clip",
+    "titulo": "La policía de Vice City no perdona nada en GTA 6",
+    "clip": "https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R",
+    "streamer": "Jerma985",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": true,
+    "hora": "15:12",
+    "run": 50121174061
   }
 ]
