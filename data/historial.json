@@ -4761,5 +4761,21 @@
     "otro_idioma": false,
     "hora": "21:59",
     "run": 50196134238
+  },
+  {
+    "fecha": "2026-12-17",
+    "turno": 10,
+    "tipo": "clip",
+    "titulo": "Las locas físicas de Jason en GTA 6",
+    "clip": "https://www.twitch.tv/illojuan/clip/SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs",
+    "streamer": "IlloJuan",
+    "links": [],
+    "resultados": {
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "23:51",
+    "run": 50211567037
   }
 ]
