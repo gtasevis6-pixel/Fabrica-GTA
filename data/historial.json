@@ -4899,5 +4899,24 @@
     "otro_idioma": false,
     "hora": "19:38",
     "run": 50402086532
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 8,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «Cosas de críos» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkVYdEdsNFYwM3dJRjBpLXNwd2NRZDJIWkR0djhXU3M5ZEtpbEFPd01uTmM0NDFNRjFqS09kNDRVRlV5emY0Sm5TMy1zTEJ6VmhRMWZjaUc5OGhEWm5NNXktMUhKWTAxM3NlQlhhNE9uYXpHSUdoMGsxeFY2TGk4YWxTRFBzdEtVQ3ZvUUp2cGkzclhfUFBJSkpndWtIWmhVYXdN0gGoAUFVX3lxTE5lNm5TTnQ0Z0xYRXp0eXhFLXVNSEdHam9WczFhalZBb21DWVloUllVaWRQRVFCQ1VKcmpXOTljNGd1T1VISS16OUI5RG5uLVZYZmZPZF9fQVpEcmhTMWtjN0xBRVpyYVlzeE4yMHJFUVZ6RWMwRlJKTDl6cFlPeGZaM1Q2NzZWOVp0TVBUck1vVDdycjVPWnVfLU85aGo2SHJUbExuMlRJQw?oc=5"
+    ],
+    "resultados": {
+      "youtube": "0pd78UYHzmY",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "20:35",
+    "run": 50410350678
   }
 ]
