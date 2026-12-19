@@ -4935,5 +4935,15 @@
     "otro_idioma": false,
     "hora": "22:05",
     "run": 50420970795
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 10,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El gancho y la portada utilizan un superlativo que no está en el material ('la más rara'), el cual solo indica que es una placa rara.; El video utiliza clips de streamers de FiveM/Roleplay que no corresponden a la novedad de GTA Online (Salvage Yard Robbery) ni muestran la placa en cuestión.; En los fotogramas se observa a una jugadora en ropa interior/bikini, lo cual roza el límite de la regla de desnudez y contenido no apto para una guía informativa.; El gancho es clickbait: afirma que es 'la más rara' para generar una urgencia que el material no sustenta."
+    ]
   }
 ]
