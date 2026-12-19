@@ -4918,5 +4918,22 @@
     "otro_idioma": false,
     "hora": "20:35",
     "run": 50410350678
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 9,
+    "tipo": "clip",
+    "titulo": "¡Cuidado al cruzar! El peor momento para curarse en GTA",
+    "clip": "https://www.twitch.tv/welchelas/clip/PlainNurturingDelicataCoolCat-faXO30qAlVi8gRSf",
+    "streamer": "welchelas",
+    "links": [],
+    "resultados": {
+      "youtube": "4BWzQOVq4Zs",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "22:05",
+    "run": 50420970795
   }
 ]
