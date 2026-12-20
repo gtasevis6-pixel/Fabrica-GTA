@@ -5072,5 +5072,24 @@
     "otro_idioma": true,
     "hora": "09:04",
     "run": 50621796715
+  },
+  {
+    "fecha": "2026-12-20",
+    "turno": 2,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «Dispara a la cámara» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTdadFRrRndDb3MtVHljMUF1V1RUVDhiZFVhU01SVTdSdHNRcV9xekNXQTlfbWVVeUFvdUtNZVRsdWFSN2EyN3FBSzJmY0xWd1VaUGRJRS1DWi1QWXhlZXNhMnRqaVZCTExLVjAzcnllWkl5R3B2SDBTdjJRTEJqTFkyUlNZM2JsSWjyalFTdWlXUGVyckRiWFpsVnZaWFduaG9oQjNaS2FUUdIBrwFBVV95cUxQNGtzWEpfUDhRQ1otd0c0RlVmUlRvOGNFcmpOWHBWUnU3MWk0OXVQME9nNkpCYXUyeDhDQkR4Wm50TUdUZnVmRHQtZWxyaEIzTExocjlDZW9iUnhZR2dQNl9tQjFBUmU3OHRvVXBmSkg0QVVtdUlBdm90OFNhTkgtTTFwNVR0Nlp1bkRHcWZXbUFHUzdTaDFxblZDZFIwTjFpUl9LNlhZUkFVVEpyQXdn?oc=5"
+    ],
+    "resultados": {
+      "youtube": "32ZyP8_7t6Y",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "14:16",
+    "run": 50654568163
   }
 ]
