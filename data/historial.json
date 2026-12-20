@@ -5023,5 +5023,22 @@
     "otro_idioma": false,
     "hora": "19:06",
     "run": 50544873462
+  },
+  {
+    "fecha": "2026-12-19",
+    "turno": 7,
+    "tipo": "clip",
+    "titulo": "Cuando las escaleras mecánicas te juegan en contra en GTA 6",
+    "clip": "https://www.twitch.tv/illojuan/clip/LachrymoseAttractiveDugongChefFrank-gip2iNoTA7GOt6gl",
+    "streamer": "IlloJuan",
+    "links": [],
+    "resultados": {
+      "youtube": "21ZJvQ5sKvU",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "21:56",
+    "run": 50560587538
   }
 ]
