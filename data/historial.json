@@ -5133,5 +5133,16 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El gancho y el título presentan como un hecho que GTA 6 es el más vendido de la historia en PS5 y Xbox, pero esto no figura en el MATERIAL. El dato más cercano en el material [6] dice que 2,3 millones de jugadores cambiaron Minecraft por GTA 6, no que sea el más vendido de la historia.; El guion inventa datos específicos ('ya es el juego más vendido de la historia para PlayStation cinco y Xbox Series en Estados Unidos') que no están respaldados por el material proporcionado.; El guion usa voseo ('¿Ya sos parte...?'), lo cual está prohibido por las reglas de estilo (requiere español latino neutro).; El título usa 'oficial' para una información que no está confirmada en el material."
     ]
+  },
+  {
+    "fecha": "2026-12-21",
+    "turno": 2,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: El video muestra gameplay de Red Dead Redemption 2 y GTA V en lugar de las imágenes de GTA Online correspondientes a la guía.; A pesar de incluir el texto 'GAMEPLAY ILUSTRATIVO', el contenido visual es totalmente ajeno a lo que se explica (se habla de placas de autos y desguaces mientras se ve a un vaquero caminando y disparando).; No se muestra en ningún momento la placa LS Pounders ni el negocio de Desguace mencionado.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El gancho y el título son engañosos (clickbait): presentan el contenido como si fuera para 'GTA Online' (el juego oficial de Rockstar), cuando se trata de un mod para 'FiveM'.; El video muestra imágenes de Red Dead Redemption 2 (se ve el logo de 'Analizar ave' de RDR2 y el personaje con sombrero de vaquero), lo cual no tiene relación con la noticia de un Battle Royale para FiveM/GTA."
+    ]
   }
 ]
