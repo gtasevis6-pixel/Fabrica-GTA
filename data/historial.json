@@ -5123,5 +5123,15 @@
     "otro_idioma": false,
     "hora": "21:27",
     "run": 50700047440
+  },
+  {
+    "fecha": "2026-12-20",
+    "turno": 10,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El gancho y el título presentan como un hecho que GTA 6 es el más vendido de la historia en PS5 y Xbox, pero esto no figura en el MATERIAL. El dato más cercano en el material [6] dice que 2,3 millones de jugadores cambiaron Minecraft por GTA 6, no que sea el más vendido de la historia.; El guion inventa datos específicos ('ya es el juego más vendido de la historia para PlayStation cinco y Xbox Series en Estados Unidos') que no están respaldados por el material proporcionado.; El guion usa voseo ('¿Ya sos parte...?'), lo cual está prohibido por las reglas de estilo (requiere español latino neutro).; El título usa 'oficial' para una información que no está confirmada en el material."
+    ]
   }
 ]
