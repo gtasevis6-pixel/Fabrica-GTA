@@ -5232,5 +5232,16 @@
     "otro_idioma": false,
     "hora": "14:58",
     "run": 51398700290
+  },
+  {
+    "fecha": "2026-12-23",
+    "turno": 5,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: No hubo noticias ni guías nuevas que valgan la pena.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El material no menciona ningun video musical de Travis Scott ni relacionado con GTA 6."
+    ]
   }
 ]
