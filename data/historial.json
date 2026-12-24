@@ -5281,5 +5281,16 @@
     "otro_idioma": false,
     "hora": "14:32",
     "run": 51633939166
+  },
+  {
+    "fecha": "2026-12-24",
+    "turno": 5,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: La misión 'Yo nací en VC' no existe en el material proporcionado. Los links hablan de misiones de capítulos generales, consejos para Navidad, el 100% y armas, pero nunca mencionan ese nombre de misión ni sus pasos específicos.; El contenido del video inventa datos y objetivos de misión (llegar sin policía, tiros a la cabeza, escapar por callejones) que no están en las fuentes.; El gancho, título y caption tienen faltas de ortografía (falta de tildes en 'nací', 'cómo', 'fácil', 'costó').",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El video muestra imágenes de un juego diferente o un mod que no es GTA 6 (se ve a Arthur Morgan de RDR2 y menús de fans), lo cual contradice la regla de no usar material engañoso o de versiones no oficiales.; Las imágenes del video no coinciden con la noticia: mientras el texto habla del videoclip de Travis Scott, las imágenes muestran un gameplay del streamer IlloJuan en un escenario que no tiene nada que ver con el videoclip mencionado.; El audio/texto menciona detalles específicos de la trama ('última misión del primer capítulo') que no están presentes en el material de referencia proporcionado.; Se menciona que el video es 'oficial' cuando el material de referencia solo habla de un videoclip musical, no de una producción oficial de Rockstar Games."
+    ]
   }
 ]
