@@ -5243,5 +5243,24 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El material no menciona ningun video musical de Travis Scott ni relacionado con GTA 6."
     ]
+  },
+  {
+    "fecha": "2026-12-23",
+    "turno": 8,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «Cabezas de cartel» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVlgwMXFmSWtJYjVaV214Y2czeEFHeE5uc0ZNRG00QVNkRDBHLVpSeFZkb0VhMUd4N2Q0dmpra0Q2UlpHS0szZElDeGh6eTEtaFlZRnR6d0dxUDVLbGdRUkhScmM2R0NXNlhadkhDcmpweEVZN1FlaHZMMkdPWl9LOW9NUzVhZzN6VGg0S2NveS16TkczejRzSVlRRUhtX3BJU2dFQ3U4b9IBrAFBVV95cUxORGdjN0dwb190ejhDMzQ0X2t4RC1iTzVQb2t4MGNheGFjRlo4eHpyWllXSFdHbDVHdEhsWmFERFNZY1BKWTRhUmJiVklnQ2VpSlFRMnlwV3ViV295cVZEd0VUSWw5UGxuRFF4ekpMRFRmR3Bjal9DdkgtSGpPWmk0REFZWHIzcHZyM1V0WlFUekFpYmhiX3E3bk82QnZaTnRPOTg2NkN4bENxQldJ?oc=5"
+    ],
+    "resultados": {
+      "youtube": "IUXYQyDC6Mg",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "00:14",
+    "run": 51497361289
   }
 ]
