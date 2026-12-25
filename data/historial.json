@@ -5322,5 +5322,24 @@
     "otro_idioma": false,
     "hora": "14:29",
     "run": 51820983065
+  },
+  {
+    "fecha": "2026-12-25",
+    "turno": 5,
+    "tipo": "guia",
+    "titulo": "GTA 6: cómo pasar «Yo nací en VC» (guía fácil)",
+    "clip": "",
+    "streamer": "",
+    "links": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3c3SUlTVi1IeGQ5dUY3SG15YlZ5T05GRE81Q05CS2RySFY3THV6SmduaFk5WTlwNHc5dG1CLTVmcGwzdXhVcUhpN1NjUVNmOGxGLU5SbklYM2lMcXBlUlNxYzJNb0ZEM1JOaFAxeVV3V25UblZWZndBQm1DZ3c2TVNZRjRVS0JsaVNHYTNVRm1xSW1iZ283Rm9Pa2EzN1M4c1HSAacBQVVfeXFMTWpUbVNWVUljd2huSU12YlBjQk10R29SVFFmRFhRZEJuZDhLV0lURnp1WG0zcTdlcWlITFZUVnBXNUxvWXYtNGpJR1IxR2hjWTVwUmNLX1oteWVuUFIyS0ViV2Uydlo3TlVvZjAzc2xCbUdQSUlKazlLc0ZVYUhBQUFJaXM1VkVRY2sxUTRfSnNNU0MzX0FTdUlfOGpmQjN3WTFHMGFQNzA?oc=5"
+    ],
+    "resultados": {
+      "youtube": "bK9jUAzbfYI",
+      "instagram_reel": "ERROR: Instagram (vía página de Facebook): Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)",
+      "facebook": "ERROR: Facebook no abrió la subida: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page. (código 190, OAuthException)"
+    },
+    "otro_idioma": false,
+    "hora": "19:15",
+    "run": 51855062728
   }
 ]
