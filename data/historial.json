@@ -5292,5 +5292,16 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El video muestra imágenes de un juego diferente o un mod que no es GTA 6 (se ve a Arthur Morgan de RDR2 y menús de fans), lo cual contradice la regla de no usar material engañoso o de versiones no oficiales.; Las imágenes del video no coinciden con la noticia: mientras el texto habla del videoclip de Travis Scott, las imágenes muestran un gameplay del streamer IlloJuan en un escenario que no tiene nada que ver con el videoclip mencionado.; El audio/texto menciona detalles específicos de la trama ('última misión del primer capítulo') que no están presentes en el material de referencia proporcionado.; Se menciona que el video es 'oficial' cuando el material de referencia solo habla de un videoclip musical, no de una producción oficial de Rockstar Games."
     ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "turno": 8,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: La misión «Yo nací en VC» y los pasos para completarla no figuran en el material proporcionado.; Se están inventando datos, objetivos y nombres de misiones que no están respaldados por las fuentes suministradas, violando la regla de no inventar información.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El contenido del video y lo que se dice no coincide con el material proporcionado. El material [5] menciona un guiño a Lucía en el videoclip de Travis Scott, pero el texto y audio del video inventan que la actriz Manni L. Perez aparece interpretando a Lucía, que usa traje oficial y que la música es de la última misión del juego, datos que no figuran en ninguna fuente.; Las imágenes del video muestran gameplay de GTA V (o un mod) y no el videoclip de Travis Scott ni a la actriz mencionada.; Se presentan rumores o interpretaciones exageradas como hechos (actriz oficial confirmada, música de misiones específicas).; El video utiliza imágenes de streamers (Carola, MenosTrece) que no corresponden al tema del videoclip de Travis Scott."
+    ]
   }
 ]
