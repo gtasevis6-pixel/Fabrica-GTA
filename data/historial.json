@@ -5352,5 +5352,15 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El contenido no está en el material. Ninguna de las fuentes mencionadas habla sobre el registro de la marca SixM o sobre Take-Two registrando sistemas de Roleplay.; Se menciona información de 'fuentes internas' o proyecciones futuras (integración total en el menú) que no figuran en el material proporcionado.; La portada incluye un subtítulo con lenguaje vulgar ('tocarte los cojones') que no se ajusta al tono de la página.; El video utiliza clips de streamers sin que el contenido del video trate sobre ellos o sobre lo que están haciendo."
     ]
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 1,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El video afirma que Rockstar registró la marca 'SixM', pero este dato no figura en ninguna parte del MATERIAL proporcionado.; El contenido infringe la regla de no inventar datos, fechas o funciones del juego que no estén en el material de origen.; Se presentan rumores o información no verificada (el registro de la marca SixM) como un hecho confirmado."
+    ]
   }
 ]
