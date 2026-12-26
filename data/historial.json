@@ -5362,5 +5362,15 @@
       "clip: Ningún clip pasó la revisión hoy.",
       "novedad: El revisor rechazó la novedad: El video afirma que Rockstar registró la marca 'SixM', pero este dato no figura en ninguna parte del MATERIAL proporcionado.; El contenido infringe la regla de no inventar datos, fechas o funciones del juego que no estén en el material de origen.; Se presentan rumores o información no verificada (el registro de la marca SixM) como un hecho confirmado."
     ]
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 4,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "novedad: El revisor rechazó la novedad: El video contiene desnudos parciales (femeninos) que rompen la regla de no contenido explícito.; Toda la información sobre 'SixM' y el registro de marca es inventada. Ninguno de los artículos en el MATERIAL menciona el registro de SixM, Take-Two comprando creadores de FiveM para GTA 6, ni lanzadores oficiales de roleplay.; El video utiliza una fecha futura específica (diciembre de 2026) que no está respaldada por el material para ese hecho en particular.",
+      "clip: Ningún clip pasó la revisión hoy."
+    ]
   }
 ]
