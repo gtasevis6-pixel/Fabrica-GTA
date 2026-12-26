@@ -5341,5 +5341,16 @@
     "otro_idioma": false,
     "hora": "19:15",
     "run": 51855062728
+  },
+  {
+    "fecha": "2026-12-25",
+    "turno": 8,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "guia: El revisor rechazó la novedad: La información presentada es inventada. El material proporcionado no contiene ninguna referencia a una 'Cabaña del lago Tallaloko', un 'cuchillo especial' o un vehículo llamado 'Beast Chino'.; El contenido se basa en datos falsos que no están presentes en las fuentes bibliográficas adjuntas.; Se mencionan funciones y ubicaciones del juego que no han sido verificadas ni aparecen en el material de referencia.",
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: El contenido no está en el material. Ninguna de las fuentes mencionadas habla sobre el registro de la marca SixM o sobre Take-Two registrando sistemas de Roleplay.; Se menciona información de 'fuentes internas' o proyecciones futuras (integración total en el menú) que no figuran en el material proporcionado.; La portada incluye un subtítulo con lenguaje vulgar ('tocarte los cojones') que no se ajusta al tono de la página.; El video utiliza clips de streamers sin que el contenido del video trate sobre ellos o sobre lo que están haciendo."
+    ]
   }
 ]
