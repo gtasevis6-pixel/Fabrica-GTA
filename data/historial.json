@@ -5638,5 +5638,15 @@
     "otro_idioma": false,
     "hora": "09:39",
     "run": 53138567391
+  },
+  {
+    "fecha": "2027-01-01",
+    "turno": 4,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "novedad: El revisor rechazó la novedad: El dato sobre Jack Black no está en el material provisto. Las reglas exigen que todo dato de novedad esté en el material.",
+      "clip: Ningún clip pasó la revisión hoy."
+    ]
   }
 ]
