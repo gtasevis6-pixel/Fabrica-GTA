@@ -5648,5 +5648,15 @@
       "novedad: El revisor rechazó la novedad: El dato sobre Jack Black no está en el material provisto. Las reglas exigen que todo dato de novedad esté en el material.",
       "clip: Ningún clip pasó la revisión hoy."
     ]
+  },
+  {
+    "fecha": "2027-01-01",
+    "turno": 7,
+    "tipo": "nada",
+    "titulo": "",
+    "errores": [
+      "clip: Ningún clip pasó la revisión hoy.",
+      "novedad: El revisor rechazó la novedad: Se presenta un rumor o especulación de los fans sobre anuncios en el CES como un hecho confirmado oficialmente por Rockstar Games."
+    ]
   }
 ]
